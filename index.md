@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: post
 title: "Kasper Fischer's Blog - Home"
 permalink: /index.html
 ---
