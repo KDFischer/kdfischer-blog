@@ -1,7 +1,7 @@
+---
 layout: page
 title: "Kasper Fischer's Blog - Home"
-permalink: /
-
+permalink: /index.html
 ---
 
 # Kasper Fischer's Blog
