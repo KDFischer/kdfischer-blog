@@ -1,6 +1,6 @@
 layout: page
-title: "PAGE-TITLE"
-permalink: /home
+title: "Kasper Fischer's Blog - Home"
+permalink: /
 
 ---
 
