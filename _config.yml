@@ -11,3 +11,7 @@ defaults:
       layout: post
       author: Kasper D. Fischer
       comments: false
+
+header_pages:
+  - about.md
+  - impressum.md
