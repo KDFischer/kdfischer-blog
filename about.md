@@ -5,8 +5,6 @@ date: 2026-12-20
 permalink: /about.html
 ---
 
-# About
-
 This blog post is created by Kasper Fischer to post small notes on different things of daily private or buisness life.
 
 ## Disclaimer
