@@ -1,2 +1,3 @@
 # kdfischer-blog
-KDFischer GitHub Pages
+
+KDFischer GitHub Pages to create a minimalistic weblog.
