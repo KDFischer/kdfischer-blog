@@ -13,5 +13,6 @@ defaults:
       comments: false
 
 header_pages:
+  - index.md
   - about.md
   - impressum.md

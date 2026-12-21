@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "About"
+title: "Impressum"
 date: 2026-12-20
 permalink: /impressum.html
 ---
