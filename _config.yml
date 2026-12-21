@@ -3,7 +3,7 @@ description: Notes on HPC, geoscience and unsorted matters
 url: "https://blog.kasper-fischer.de"
 baseurl: ""
 email: webmaster@kasper-fischer.de   # needed for the contact form
-theme: jekyll-theme-clean-blog
+theme: minima
 
 defaults:
   - scope:
