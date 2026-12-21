@@ -1,5 +1,8 @@
 ---
 title: "Hello World"
+tags:
+  - blog
+  - github-pages
 ---
 
 Hello World! Nice to see you here.
