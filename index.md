@@ -1,12 +1,10 @@
 ---
 layout: home
-title: "Kasper Fischer's Blog - Home"
+title: "Kasper Fischer's Blog"
 date: 2026-12-20
-permalink: /index.html
+permalink: /
 ---
 
-# Kasper Fischer's Blog
-
-## Welcome
+#  Welcome
 
 Welcome to my blog on unsorted matters.
