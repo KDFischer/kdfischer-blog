@@ -7,4 +7,4 @@ permalink: /
 
 #  Welcome
 
-Welcome to my blog on unsorted matters.
+Welcome to my blog on HPC, geoscience and unsorted matters.
