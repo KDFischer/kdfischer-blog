@@ -10,7 +10,7 @@ permalink: /impressum.html
 
 Kasper D. Fischer  
 Kaltehardtstr. 63  
-44892 Bochum
+44892 Bochum  
 Germany
 
 ## Kontakt / Contact
