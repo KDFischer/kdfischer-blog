@@ -1,6 +1,6 @@
 ---
 layout: home
-title: "Kasper Fischer's Blog"
+title: "Home"
 date: 2026-12-20
 permalink: /
 ---
