@@ -2,6 +2,7 @@
 layout: page
 title: "About"
 date: 2026-12-20
+author: Kasper D. Fischer
 permalink: /about.html
 ---
 

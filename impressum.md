@@ -2,6 +2,7 @@
 layout: page
 title: "Impressum"
 date: 2026-12-20
+author: Kasper D. Fischer
 permalink: /impressum.html
 ---
 

@@ -2,6 +2,7 @@
 layout: home
 title: "Home"
 date: 2026-12-20
+author: Kasper D. Fischer
 permalink: /
 ---
 
