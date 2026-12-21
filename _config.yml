@@ -1,7 +1,9 @@
-
 title: Kasper Fischer's Blog
-theme: minima
-description: Kasper Fischer's Blog on unsorted matters
+description: Notes on HPC, geoscience and unsorted matters
+url: "https://blog.kasper-fischer.de"
+baseurl: ""
+email: webmaster@kasper-fischer.de   # needed for the contact form
+theme: jekyll-theme-clean-blog
 
 defaults:
   - scope:
