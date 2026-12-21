@@ -1,3 +1,13 @@
+
+title: Kasper's Blog
 theme: minima
-title: Kasper Fischer's Blog
 description: Kasper's Blog on unsorted matters
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Kasper D. Fischer
+      comments: false

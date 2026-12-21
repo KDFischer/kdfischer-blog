@@ -1,6 +1,6 @@
 ---
-layout: post
 title: "Hello World"
+date: 2026-12-21
 ---
 
-Hellow World! Nice to be here.
+Hello World! Nice to be here.
