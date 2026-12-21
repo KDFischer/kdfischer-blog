@@ -1,2 +1,2 @@
-# kdfischer.github.io
+# kdfischer-blog
 KDFischer GitHub Pages
