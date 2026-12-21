@@ -5,6 +5,11 @@ baseurl: ""
 email: webmaster@kasper-fischer.de   # needed for the contact form
 theme: minima
 
+github_username: KDFischer
+bluesky_username: kdf-bochum.bsky.social
+
+show_excerpts: true
+
 defaults:
   - scope:
       path: ""
@@ -18,3 +23,6 @@ header_pages:
   - index.md
   - about.md
   - impressum.md
+
+minima:
+  date_format: "%Y-%m-%d"
